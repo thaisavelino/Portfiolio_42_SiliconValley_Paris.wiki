@@ -1,6 +1,3 @@
-
-# Projects List
-
 These are the projects that I have completed during my time spent at 42, from April 2018 - until now.
 There are repositories containing projects.
 
