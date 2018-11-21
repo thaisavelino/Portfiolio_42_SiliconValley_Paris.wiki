@@ -1,0 +1,56 @@
+
+# Projects List
+
+These are the projects that I have completed during my time spent at 42, from April 2018 - until now.
+There are repositories containing projects.
+
+## Introduction
+
+### C Piscine
+1 month intensive selection program called the Piscine (French word for swimming pool), students that was selected bt an online test go to school and spend this 1 month where only the most rigorous and tenacious students are selected to enter the main program. The content is an introduction to Unix, C programming language and simple data structures.
+
+([C Piscine Repository not Available])
+
+### Libft
+First project after starting the main program. We code **our own C library** that we will use for following projects besides of using the C Standard Library, to use for the rest of our projects. As we progress in the curriculum, new functions are constantly added to our personal libraries.
+
+[Libft Repository](https://github.com/thaisavelino/Libft)
+
+### Fillit
+The goal of fillit is to implement a very specific algorithm that packs a list of teris tetrominoes (input) into the smallest square possible. Due to the nature of the rules, the only real solution is done through recursive backtracking.
+
+[Fillit Repository](https://github.com/thaisavelino/fillit)
+
+### Get Next Line
+  
+  Recode getline from the C Standard Library. A true test of rigor.
+
+  [Get_next_line Repository](https://github.com/thaisavelino/get_next_line)
+
+## DevOps Branch
+
+  ### Init
+  
+  This project has the goal to discover system and network basic commands, many of the services used on a server machine, as well as a few scripts that can be useful for SysAdmins on a daily basis.
+
+  [Init Repository](https://github.com/thaisavelino/init-devops)
+
+  ### Roger-skyline-1
+
+  A project about VM creation, servers configuration and security.
+  [roger-skyline-1 repository](ttps://github.com/thaisavelino/roger-skyline-1)
+
+  ### Docker
+
+  ([Repository] () need to add on git)
+
+## Piscines
+
+Like the C Piscine from selection period, 42 has 2 week intensive programs that act as introductory crash courses to other programming paradigms.
+
+I haven't made it yet
+
+## Exams
+
+There are 2 currently levels: **beginner** (fundamental C concepts) and **intermediate** (algorithms). Check my solutions for the exam challanges [here](https://github.com/thaisavelino/ExamC-study)
+
